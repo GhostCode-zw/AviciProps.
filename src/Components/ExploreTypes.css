@@ -1,0 +1,71 @@
+.explore-section {
+  padding: clamp(20px, 4vw, 40px) clamp(3%, 5vw, 5%);
+  background-color: #0b111e; /* Deep dark macOS-style background */
+  text-align: center;
+  color: white;
+}
+
+.sub-tag {
+  color: #ff5f1f;
+  font-size: 0.9rem;
+  font-weight: 500;
+  margin-bottom: 10px;
+  letter-spacing: 1px;
+}
+
+.section-title {
+  font-size: clamp(1.5rem, 5vw, 2rem);
+  font-weight: 700;
+  margin-bottom: clamp(20px, 6vw, 30px);
+}
+
+.highlight {
+  color: #c4f135; /* Neon lime accent from the design */
+}
+
+.types-grid {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.type-card {
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 28px; /* macOS squircle curvature */
+  padding: 20px 15px;
+  width: 150px;
+  transition: all 0.3s cubic-bezier(0.25, 1, 0.5, 1);
+  cursor: pointer;
+}
+
+/* The "Selection" effect */
+.type-card:hover {
+  background: rgba(255, 255, 255, 0.07);
+  border-color: #c4f135;
+  transform: translateY(-10px);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.4);
+}
+
+.icon-wrapper {
+  font-size: 2rem;
+  margin-bottom: 15px;
+  display: block;
+  transition: transform 0.3s ease;
+}
+
+.type-card:hover .icon-wrapper {
+  transform: scale(1.15);
+}
+
+.type-name {
+  font-size: 1.2rem;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.property-count {
+  font-size: 0.85rem;
+  color: #888;
+}

@@ -1,0 +1,16 @@
+/* Footer Styles - Ensure dark background spans full width */
+.footer-container {
+  background-color: #0b2c4a;
+  width: 100%;
+  margin-left: calc(-50vw + 50%);
+  margin-right: calc(-50vw + 50%);
+}
+
+/* Ensure footer element has dark background */
+footer {
+  background-color: #0b2c4a !important;
+  width: 100% !important;
+  left: 0 !important;
+  right: 0 !important;
+  position: relative !important;
+}

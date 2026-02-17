@@ -1,0 +1,61 @@
+.stats-section {
+  background-color: #ffffff;
+  padding: 80px 20px;
+}
+
+.stats-glass-container {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(15px);
+  -webkit-backdrop-filter: blur(15px);
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  border-radius: 24px;
+  padding: 40px 20px;
+  margin-top: 60px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.05);
+  max-width: 1000px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.stat-item {
+  text-align: center;
+  flex: 1;
+}
+
+.stat-item h3 {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #003366; /* WestProp Signature Blue */
+  margin-bottom: 5px;
+  font-variant-numeric: tabular-nums; /* Prevents text jumping while counting */
+}
+
+.stat-item p {
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: #86868b;
+  font-weight: 600;
+}
+
+.stat-divider {
+  width: 1px;
+  height: 50px;
+  background: rgba(0, 0, 0, 0.1);
+}
+
+/* Responsive for mobile - stack the items */
+@media (max-width: 768px) {
+  .stats-glass-container {
+    flex-direction: column;
+    gap: 30px;
+    padding: 30px;
+  }
+  .stat-divider {
+    width: 50%;
+    height: 1px;
+  }
+}

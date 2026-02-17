@@ -1,0 +1,129 @@
+.listings-section {
+  padding: 80px 5%;
+  background: #ffffff;
+}
+
+.listings-header {
+  margin-bottom: 40px;
+}
+
+.listing-label {
+  color: #ff5f1f;
+  font-weight: 600;
+  text-transform: uppercase;
+  font-size: 0.8rem;
+  letter-spacing: 1px;
+}
+
+.listing-title {
+  font-size: clamp(1.5rem, 5vw, 2.2rem);
+  font-weight: 700;
+  color: #1d1d1f;
+}
+
+.listings-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(clamp(280px, 25vw, 320px), 1fr));
+  gap: clamp(15px, 3vw, 30px);
+}
+
+.listing-card {
+  background: #ffffff;
+  border-radius: 24px;
+  border: 1px solid #e5e5e7;
+  overflow: hidden;
+  transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1), box-shadow 0.3s;
+  cursor: pointer;
+}
+
+.listing-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.08);
+}
+
+.image-container {
+  position: relative;
+  height: 240px;
+  overflow: hidden;
+}
+
+.image-container img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.listing-card:hover .image-container img {
+  transform: scale(1.05);
+}
+
+/* macOS Status Tag */
+.status-tag {
+  position: absolute;
+  top: 15px;
+  left: 15px;
+  background: rgba(0, 0, 0, 0.5);
+  backdrop-filter: blur(8px);
+  color: white;
+  padding: 4px 12px;
+  border-radius: 8px;
+  font-size: 0.75rem;
+  font-weight: 500;
+}
+
+/* Heart Favorite Button */
+.heart-btn {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  background: white;
+  border: none;
+  width: 35px;
+  height: 35px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  color: #86868b;
+  transition: 0.2s;
+}
+
+.heart-btn:hover {
+  color: #ff3b30; /* macOS System Red */
+  transform: scale(1.1);
+}
+
+/* Glass Price Tag */
+.price-overlay {
+  position: absolute;
+  bottom: 15px;
+  left: 15px;
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(10px);
+  padding: 8px 16px;
+  border-radius: 12px;
+  color: #1d1d1f;
+  font-weight: 700;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+}
+
+.card-details {
+  padding: 20px;
+}
+
+.property-name {
+  font-size: 1.25rem;
+  font-weight: 600;
+  margin-bottom: 12px;
+  color: #1d1d1f;
+}
+
+.property-specs {
+  display: flex;
+  gap: 15px;
+  font-size: 0.9rem;
+  color: #86868b;
+}

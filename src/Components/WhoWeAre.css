@@ -1,0 +1,97 @@
+.about-section {
+  padding: 120px 8%;
+  background-color: #ffffff;
+  overflow: hidden;
+}
+
+.about-grid {
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr; /* Text gets more room */
+  gap: 80px;
+  align-items: flex-start;
+}
+
+.about-title {
+  font-size: 2.8rem;
+  font-weight: 700;
+  color: #003366; /* WestProp Signature Blue */
+  margin-bottom: 30px;
+  position: relative;
+}
+
+.about-title::after {
+  content: '';
+  position: absolute;
+  bottom: -10px;
+  left: 0;
+  width: 60px;
+  height: 3px;
+  background: #ff5f1f; /* Avici/WestProp Orange accent */
+}
+
+.about-lead {
+  font-size: 1.25rem;
+  color: #1d1d1f;
+  line-height: 1.5;
+  font-weight: 500;
+  margin-bottom: 25px;
+}
+
+.about-body {
+  font-size: 1rem;
+  color: #6e6e73; /* Apple-style gray for secondary text */
+  line-height: 1.7;
+  margin-bottom: 40px;
+}
+
+.about-image-container {
+  position: relative;
+  z-index: 1;
+}
+
+.about-img {
+  width: 100%;
+  border-radius: 20px;
+  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.15);
+  z-index: 2;
+  position: relative;
+}
+
+.img-backdrop-accent {
+  position: absolute;
+  top: 20px;
+  right: -20px;
+  width: 100%;
+  height: 100%;
+  background: #f5f5f7;
+  border-radius: 20px;
+  z-index: 0;
+}
+
+.mac-outline-btn {
+  background: transparent;
+  border: 1px solid #003366;
+  color: #003366;
+  padding: 12px 28px;
+  border-radius: 30px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.mac-outline-btn:hover {
+  background: #003366;
+  color: #ffffff;
+  transform: translateY(-2px);
+}
+
+/* Responsive fix for mobile */
+@media (max-width: 968px) {
+  .about-grid {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+}
